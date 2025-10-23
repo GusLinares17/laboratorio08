@@ -1,0 +1,24 @@
+ol { margin-top: 12px; padding-left: 28px; }
+li { margin: 4px 0; padding: 6px; }
+
+/* Alternar colores gris */
+li:nth-child(odd)  { background: #eee; }
+li:nth-child(even) { background: #ccc; }
+
+/* Prefijo ==> */
+li::before {
+  content: "==> ";
+  font-weight: bold;
+}
+
+/* Hover: puntero + fondo gris claro */
+li:hover {
+  cursor: pointer;
+  background: #f2f2f2;
+}
+
+/* Sufijo \/ cuando la tarea está hecha */
+li.hecha::after {
+  content: " \\/";
+  font-weight: bold;
+}
