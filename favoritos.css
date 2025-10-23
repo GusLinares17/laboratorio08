@@ -1,0 +1,9 @@
+ul { margin-top: 12px; }
+li { margin: 6px 0; }
+a { padding: 4px 6px; display: inline-block; text-decoration: none; }
+
+/* Reglas exactas del PDF */
+a:link    { color: green;  background: #e8f6e8; }
+a:visited { color: purple; background: #efe2ff; }
+a:hover   { color: red;    background: #ffe2e2; }
+a:active  { color: orange; background: #ffeacc; }
