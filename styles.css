@@ -16,18 +16,7 @@ p::first-letter {
 }
 
 ::selection {
-  background-color: yellow;
-  color: red;
-}
-
-*::selection {               /* cualquier texto */
-  background-color: yellow;
-  color: red;
-}
-p::selection,
-h1::selection,
-h2::selection {
-  background-color: yellow;
+  background: yellow;
   color: red;
 }
 
@@ -48,3 +37,10 @@ h2::selection {
   content: " <---";
   color: green;
 }
+
+nav ul { list-style: none; padding: 0; }
+nav ul li { display: inline; margin-right: 12px; }
+nav a:link    { color: blue; }
+nav a:visited { color: purple; }
+nav a:hover   { color: red; }
+nav a:active  { color: orange; }
