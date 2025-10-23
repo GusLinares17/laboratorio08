@@ -1,0 +1,14 @@
+/* 1️⃣ Solo los párrafos dentro del div */
+div p {
+  color: blue;
+}
+
+/* 2️⃣ El párrafo que está inmediatamente después del h2 */
+h2 + p {
+  color: red;
+}
+
+/* 3️⃣ Todos los párrafos que siguen a un h2 */
+h2 ~ p {
+  color: green;
+}
